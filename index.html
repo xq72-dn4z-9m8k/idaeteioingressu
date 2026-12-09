@@ -99,7 +99,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-acti
 
   <header id="top" class="ui">
     <p class="kicker">NADA É POR ACASO</p>
-    <p class="sub">Sandy &amp; Junior · Julho de 2027</p>
+    <p class="sub">Sandy &amp; Junior · Julho e Outubro de 2027</p>
     <div id="clock" aria-live="off">
       <div class="unit"><span class="num" id="dd">000</span><span class="lab">DIAS</span></div>
       <div class="unit"><span class="num" id="hh">00</span><span class="lab">HORAS</span></div>
@@ -115,7 +115,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-acti
 
   <section id="finale">
     <p class="fk">NADA É POR ACASO</p>
-    <p class="fs">Sandy &amp; Junior · Julho de 2027</p>
+    <p class="fs">Sandy &amp; Junior · Julho e Outubro de 2027</p>
     <div id="fclock"><div id="fwrap">
       <div class="fu"><span class="fn" id="fdd">000</span><span class="fl">DIAS</span></div>
       <div class="fu"><span class="fn" id="fhh">00</span><span class="fl">HORAS</span></div>
@@ -139,11 +139,11 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-acti
 const DAY = 864e5;
 const START = Date.parse('2026-12-02T00:00:00-03:00');          // dia em que a contagem começou
 const PEOPLE = [
-  { id:'kayo',    name:'Kayo',    photo:'photos/kayo.jpg',    shows:['2027-07-09'],               ring:0, spread:1.0 },
-  { id:'marcela', name:'Marcela', photo:'photos/marcela.jpg', shows:['2027-07-09'],               ring:0, spread:1.0, phase:Math.PI },
-  { id:'irae',    name:'Irae',    photo:'photos/irae.jpg',    shows:['2027-07-01','2027-07-23'],  ring:1, spread:0.55 },
-  { id:'dayane',  name:'Dayane',  photo:'photos/dayane.jpg',  shows:['2027-07-11'],               ring:1, spread:0.55, phase:Math.PI },
-  { id:'daniel',  name:'Daniel',  photo:'photos/daniel.jpg',  shows:['2027-07-11','2027-07-25'],  ring:2, spread:0.8 }
+  { id:'kayo',    name:'Kayo',    photo:'photos/kayo.jpg',    shows:['2027-10-02'],               ring:0, spread:1.0 },
+  { id:'marcela', name:'Marcela', photo:'photos/marcela.jpg', shows:['2027-10-02'],               ring:0, spread:1.0, phase:Math.PI },
+  { id:'irae',    name:'Irae',    photo:'photos/irae.jpg',    shows:['2027-07-01','2027-10-02'],  ring:1, spread:0.55 },
+  { id:'dayane',  name:'Dayane',  photo:'photos/dayane.jpg',  shows:['2027-10-02'],               ring:1, spread:0.55, phase:Math.PI },
+  { id:'daniel',  name:'Daniel',  photo:'photos/daniel.jpg',  shows:['2027-07-11','2027-07-25','2027-10-02'], ring:2, spread:0.8 }
 ];
 const CITY = {};   // ex.: CITY['2027-07-01'] = 'Brasília'
 
